@@ -2,7 +2,7 @@
   "schema_version": "2.0.0",
   "provider": "google_ai_studio",
   "name": "Google AI Studio (Gemini)",
-  "updated_at": "2026-11-30T19:19:14.410892",
+  "updated_at": "2026-12-01T19:19:19.965770",
   "total_models": 65,
   "tasks_summary": {
     "text-generation": 25,
@@ -218,8 +218,8 @@
         "default_temperature": 1.0
       },
       "pricing": {
-        "input_per_1m": 2.0,
-        "output_per_1m": 10.0
+        "input_per_1m": 4.0,
+        "output_per_1m": 20.0
       },
       "features": {
         "thinking": true,
@@ -269,8 +269,8 @@
         "default_temperature": 1.0
       },
       "pricing": {
-        "input_per_1m": 2.0,
-        "output_per_1m": 10.0
+        "input_per_1m": 4.0,
+        "output_per_1m": 20.0
       },
       "features": {
         "thinking": true,
@@ -933,15 +933,13 @@
       },
       "features": {
         "thinking": false,
-        "function_calling": true,
-        "structured_outputs": true,
-        "system_instruction": true,
+        "function_calling": false,
+        "structured_outputs": false,
+        "system_instruction": false,
         "caching": false,
-        "streaming": true
+        "streaming": false
       },
-      "supported_actions": [
-        "bidiGenerateContent"
-      ],
+      "supported_actions": [],
       "rank": 16
     },
     "gemini-3.8-live-extended-thinking": {
