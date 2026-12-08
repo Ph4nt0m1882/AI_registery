@@ -2,13 +2,13 @@
   "schema_version": "2.0.0",
   "provider": "google_ai_studio",
   "name": "Google AI Studio (Gemini)",
-  "updated_at": "2026-12-07T19:19:44.055518",
-  "total_models": 67,
+  "updated_at": "2026-12-08T19:19:51.114996",
+  "total_models": 68,
   "tasks_summary": {
     "text-generation": 25,
     "realtime-multimodal": 11,
     "text-to-speech": 5,
-    "text-to-image": 8,
+    "text-to-image": 9,
     "text-to-music": 4,
     "robotics": 2,
     "deep-research": 6,
@@ -1794,6 +1794,55 @@
       ],
       "rank": 33
     },
+    "gemini-nano-banana-3": {
+      "id": "gemini-nano-banana-3",
+      "full_id": "models/gemini-nano-banana-3",
+      "display_name": "Nano Banana 3",
+      "family": "gemini",
+      "category": "image_gen",
+      "tier": "standard",
+      "is_recommended": false,
+      "is_open_source": false,
+      "description": {
+        "en": "Gemini Nano Banana 3."
+      },
+      "tasks": [
+        "text-to-image"
+      ],
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "supports_documents": false
+      },
+      "limits": {
+        "context_window": 131072,
+        "max_output_tokens": 65536,
+        "default_temperature": 1.0
+      },
+      "pricing": {
+        "input_per_1m": 1.5,
+        "output_per_1m": 7.5
+      },
+      "features": {
+        "thinking": true,
+        "function_calling": false,
+        "structured_outputs": false,
+        "system_instruction": true,
+        "caching": false,
+        "streaming": true
+      },
+      "supported_actions": [
+        "generateContent",
+        "countTokens",
+        "batchGenerateContent"
+      ],
+      "rank": 34
+    },
     "gemini-3-pro-image-preview": {
       "id": "gemini-3-pro-image-preview",
       "full_id": "models/gemini-3-pro-image-preview",
@@ -1842,7 +1891,7 @@
         "countTokens",
         "batchGenerateContent"
       ],
-      "rank": 34
+      "rank": 35
     },
     "gemini-3-pro-image": {
       "id": "gemini-3-pro-image",
@@ -1892,7 +1941,7 @@
         "countTokens",
         "batchGenerateContent"
       ],
-      "rank": 35
+      "rank": 36
     },
     "gemini-nano-banana-2.1": {
       "id": "gemini-nano-banana-2.1",
@@ -1941,7 +1990,7 @@
         "countTokens",
         "batchGenerateContent"
       ],
-      "rank": 36
+      "rank": 37
     },
     "gemini-embedding-2-preview": {
       "id": "gemini-embedding-2-preview",
@@ -1994,7 +2043,7 @@
         "countTokens",
         "asyncBatchEmbedContent"
       ],
-      "rank": 37
+      "rank": 38
     },
     "gemini-embedding-2": {
       "id": "gemini-embedding-2",
@@ -2047,7 +2096,7 @@
         "countTokens",
         "asyncBatchEmbedContent"
       ],
-      "rank": 38
+      "rank": 39
     },
     "gemini-omni-1.2-flash": {
       "id": "gemini-omni-1.2-flash",
@@ -2097,7 +2146,7 @@
         "generateContent",
         "countTokens"
       ],
-      "rank": 39
+      "rank": 40
     },
     "gemini-omni-1.1-flash": {
       "id": "gemini-omni-1.1-flash",
@@ -2149,7 +2198,7 @@
         "generateContent",
         "countTokens"
       ],
-      "rank": 40
+      "rank": 41
     },
     "gemini-pro-latest": {
       "id": "gemini-pro-latest",
@@ -2202,7 +2251,7 @@
         "createCachedContent",
         "batchGenerateContent"
       ],
-      "rank": 41
+      "rank": 42
     },
     "gemini-flash-latest": {
       "id": "gemini-flash-latest",
@@ -2255,7 +2304,7 @@
         "createCachedContent",
         "batchGenerateContent"
       ],
-      "rank": 42
+      "rank": 43
     },
     "gemini-flash-lite-latest": {
       "id": "gemini-flash-lite-latest",
@@ -2308,7 +2357,7 @@
         "createCachedContent",
         "batchGenerateContent"
       ],
-      "rank": 43
+      "rank": 44
     },
     "antigravity-preview-09-2026": {
       "id": "antigravity-preview-09-2026",
@@ -2357,7 +2406,7 @@
         "generateContent",
         "countTokens"
       ],
-      "rank": 44
+      "rank": 45
     },
     "antigravity-preview-05-2026": {
       "id": "antigravity-preview-05-2026",
@@ -2406,7 +2455,7 @@
         "generateContent",
         "countTokens"
       ],
-      "rank": 45
+      "rank": 46
     },
     "deep-research-preview-04-2026": {
       "id": "deep-research-preview-04-2026",
@@ -2455,7 +2504,7 @@
         "generateContent",
         "countTokens"
       ],
-      "rank": 46
+      "rank": 47
     },
     "nano-banana-pro-preview": {
       "id": "nano-banana-pro-preview",
@@ -2505,7 +2554,7 @@
         "countTokens",
         "batchGenerateContent"
       ],
-      "rank": 47
+      "rank": 48
     },
     "lyria-realtime-exp": {
       "id": "lyria-realtime-exp",
@@ -2553,7 +2602,7 @@
       "supported_actions": [
         "bidiGenerateMusic"
       ],
-      "rank": 48
+      "rank": 49
     },
     "gemini-omni-flash-preview": {
       "id": "gemini-omni-flash-preview",
@@ -2605,7 +2654,7 @@
         "generateContent",
         "countTokens"
       ],
-      "rank": 49
+      "rank": 50
     },
     "gemini-embedding-001": {
       "id": "gemini-embedding-001",
@@ -2655,7 +2704,7 @@
         "countTokens",
         "asyncBatchEmbedContent"
       ],
-      "rank": 50
+      "rank": 51
     },
     "gemini-decision-1": {
       "id": "gemini-decision-1",
@@ -2704,7 +2753,7 @@
       "supported_actions": [
         "createDecision"
       ],
-      "rank": 51
+      "rank": 52
     },
     "gemma-4-26b-a4b-it": {
       "id": "gemma-4-26b-a4b-it",
@@ -2752,7 +2801,7 @@
         "generateContent",
         "countTokens"
       ],
-      "rank": 52
+      "rank": 53
     },
     "antigravity-preview-latest": {
       "id": "antigravity-preview-latest",
@@ -2800,7 +2849,7 @@
         "generateContent",
         "countTokens"
       ],
-      "rank": 53
+      "rank": 54
     },
     "gemini-3.1-pro-preview-customtools": {
       "id": "gemini-3.1-pro-preview-customtools",
@@ -2853,7 +2902,7 @@
         "createCachedContent",
         "batchGenerateContent"
       ],
-      "rank": 54
+      "rank": 55
     },
     "gemini-2.5-computer-use-preview-10-2025": {
       "id": "gemini-2.5-computer-use-preview-10-2025",
@@ -2902,7 +2951,7 @@
         "generateContent",
         "countTokens"
       ],
-      "rank": 55
+      "rank": 56
     },
     "gemini-robotics-er-2-preview": {
       "id": "gemini-robotics-er-2-preview",
@@ -2953,7 +3002,7 @@
         "createCachedContent",
         "batchGenerateContent"
       ],
-      "rank": 56
+      "rank": 57
     },
     "aqa": {
       "id": "aqa",
@@ -3000,7 +3049,7 @@
       "supported_actions": [
         "generateAnswer"
       ],
-      "rank": 57
+      "rank": 58
     },
     "gemini-3-flash-preview": {
       "id": "gemini-3-flash-preview",
@@ -3053,7 +3102,7 @@
         "createCachedContent",
         "batchGenerateContent"
       ],
-      "rank": 58
+      "rank": 59
     },
     "gemini-2.5-pro": {
       "id": "gemini-2.5-pro",
@@ -3106,7 +3155,7 @@
         "createCachedContent",
         "batchGenerateContent"
       ],
-      "rank": 59
+      "rank": 60
     },
     "gemini-2.5-flash-native-audio-preview-12-2025": {
       "id": "gemini-2.5-flash-native-audio-preview-12-2025",
@@ -3157,7 +3206,7 @@
         "countTokens",
         "bidiGenerateContent"
       ],
-      "rank": 60
+      "rank": 61
     },
     "gemini-2.5-flash-native-audio-preview-09-2025": {
       "id": "gemini-2.5-flash-native-audio-preview-09-2025",
@@ -3208,7 +3257,7 @@
         "countTokens",
         "bidiGenerateContent"
       ],
-      "rank": 61
+      "rank": 62
     },
     "gemini-2.5-flash-native-audio-latest": {
       "id": "gemini-2.5-flash-native-audio-latest",
@@ -3259,7 +3308,7 @@
         "countTokens",
         "bidiGenerateContent"
       ],
-      "rank": 62
+      "rank": 63
     },
     "gemini-2.5-flash": {
       "id": "gemini-2.5-flash",
@@ -3312,7 +3361,7 @@
         "createCachedContent",
         "batchGenerateContent"
       ],
-      "rank": 63
+      "rank": 64
     },
     "gemini-2.5-flash-lite": {
       "id": "gemini-2.5-flash-lite",
@@ -3365,7 +3414,7 @@
         "createCachedContent",
         "batchGenerateContent"
       ],
-      "rank": 64
+      "rank": 65
     },
     "gemini-2.5-pro-preview-tts": {
       "id": "gemini-2.5-pro-preview-tts",
@@ -3414,7 +3463,7 @@
         "generateContent",
         "batchGenerateContent"
       ],
-      "rank": 65
+      "rank": 66
     },
     "gemini-2.5-flash-preview-tts": {
       "id": "gemini-2.5-flash-preview-tts",
@@ -3462,7 +3511,7 @@
         "countTokens",
         "generateContent"
       ],
-      "rank": 66
+      "rank": 67
     },
     "gemini-2.5-flash-image": {
       "id": "gemini-2.5-flash-image",
@@ -3512,7 +3561,7 @@
         "countTokens",
         "batchGenerateContent"
       ],
-      "rank": 67
+      "rank": 68
     }
   }
 }
