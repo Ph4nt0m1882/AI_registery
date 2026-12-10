@@ -2,17 +2,17 @@
   "schema_version": "2.0.0",
   "provider": "google_ai_studio",
   "name": "Google AI Studio (Gemini)",
-  "updated_at": "2026-12-08T19:19:51.114996",
-  "total_models": 68,
+  "updated_at": "2026-12-10T19:20:09.701951",
+  "total_models": 70,
   "tasks_summary": {
     "text-generation": 25,
-    "realtime-multimodal": 11,
+    "realtime-multimodal": 12,
     "text-to-speech": 5,
     "text-to-image": 9,
     "text-to-music": 4,
     "robotics": 2,
     "deep-research": 6,
-    "speech-to-text": 1,
+    "speech-to-text": 2,
     "embeddings": 3,
     "text-to-video": 2
   },
@@ -2604,6 +2604,102 @@
       ],
       "rank": 49
     },
+    "gemini-transcribe-live-1": {
+      "id": "gemini-transcribe-live-1",
+      "full_id": "models/gemini-transcribe-live-1",
+      "display_name": "Gemini Transcribe Live 1",
+      "family": "gemini",
+      "category": "transcribe",
+      "tier": "standard",
+      "is_recommended": false,
+      "is_open_source": false,
+      "description": {
+        "en": "Gemini Transcribe Live 1"
+      },
+      "tasks": [
+        "realtime-multimodal"
+      ],
+      "modalities": {
+        "input": [
+          "audio",
+          "text",
+          "video"
+        ],
+        "output": [
+          "audio",
+          "text"
+        ],
+        "supports_documents": false
+      },
+      "limits": {
+        "context_window": 32768,
+        "max_output_tokens": 8192,
+        "default_temperature": 1.0
+      },
+      "pricing": {
+        "input_per_1m": null,
+        "output_per_1m": null
+      },
+      "features": {
+        "thinking": false,
+        "function_calling": false,
+        "structured_outputs": false,
+        "system_instruction": true,
+        "caching": false,
+        "streaming": true
+      },
+      "supported_actions": [
+        "bidiGenerateContent"
+      ],
+      "rank": 50
+    },
+    "gemini-transcribe-1": {
+      "id": "gemini-transcribe-1",
+      "full_id": "models/gemini-transcribe-1",
+      "display_name": "Gemini Transcribe 1",
+      "family": "gemini",
+      "category": "transcribe",
+      "tier": "standard",
+      "is_recommended": false,
+      "is_open_source": false,
+      "description": {
+        "en": "Gemini Transcribe 1"
+      },
+      "tasks": [
+        "speech-to-text"
+      ],
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ],
+        "supports_documents": false
+      },
+      "limits": {
+        "context_window": 1048576,
+        "max_output_tokens": 262144,
+        "default_temperature": 1.0
+      },
+      "pricing": {
+        "input_per_1m": null,
+        "output_per_1m": null
+      },
+      "features": {
+        "thinking": false,
+        "function_calling": false,
+        "structured_outputs": false,
+        "system_instruction": true,
+        "caching": false,
+        "streaming": true
+      },
+      "supported_actions": [
+        "generateContent",
+        "countTokens"
+      ],
+      "rank": 51
+    },
     "gemini-omni-flash-preview": {
       "id": "gemini-omni-flash-preview",
       "full_id": "models/gemini-omni-flash-preview",
@@ -2654,7 +2750,7 @@
         "generateContent",
         "countTokens"
       ],
-      "rank": 50
+      "rank": 52
     },
     "gemini-embedding-001": {
       "id": "gemini-embedding-001",
@@ -2704,7 +2800,7 @@
         "countTokens",
         "asyncBatchEmbedContent"
       ],
-      "rank": 51
+      "rank": 53
     },
     "gemini-decision-1": {
       "id": "gemini-decision-1",
@@ -2753,7 +2849,7 @@
       "supported_actions": [
         "createDecision"
       ],
-      "rank": 52
+      "rank": 54
     },
     "gemma-4-26b-a4b-it": {
       "id": "gemma-4-26b-a4b-it",
@@ -2801,7 +2897,7 @@
         "generateContent",
         "countTokens"
       ],
-      "rank": 53
+      "rank": 55
     },
     "antigravity-preview-latest": {
       "id": "antigravity-preview-latest",
@@ -2849,7 +2945,7 @@
         "generateContent",
         "countTokens"
       ],
-      "rank": 54
+      "rank": 56
     },
     "gemini-3.1-pro-preview-customtools": {
       "id": "gemini-3.1-pro-preview-customtools",
@@ -2902,7 +2998,7 @@
         "createCachedContent",
         "batchGenerateContent"
       ],
-      "rank": 55
+      "rank": 57
     },
     "gemini-2.5-computer-use-preview-10-2025": {
       "id": "gemini-2.5-computer-use-preview-10-2025",
@@ -2951,7 +3047,7 @@
         "generateContent",
         "countTokens"
       ],
-      "rank": 56
+      "rank": 58
     },
     "gemini-robotics-er-2-preview": {
       "id": "gemini-robotics-er-2-preview",
@@ -3002,7 +3098,7 @@
         "createCachedContent",
         "batchGenerateContent"
       ],
-      "rank": 57
+      "rank": 59
     },
     "aqa": {
       "id": "aqa",
@@ -3049,7 +3145,7 @@
       "supported_actions": [
         "generateAnswer"
       ],
-      "rank": 58
+      "rank": 60
     },
     "gemini-3-flash-preview": {
       "id": "gemini-3-flash-preview",
@@ -3102,7 +3198,7 @@
         "createCachedContent",
         "batchGenerateContent"
       ],
-      "rank": 59
+      "rank": 61
     },
     "gemini-2.5-pro": {
       "id": "gemini-2.5-pro",
@@ -3155,7 +3251,7 @@
         "createCachedContent",
         "batchGenerateContent"
       ],
-      "rank": 60
+      "rank": 62
     },
     "gemini-2.5-flash-native-audio-preview-12-2025": {
       "id": "gemini-2.5-flash-native-audio-preview-12-2025",
@@ -3206,7 +3302,7 @@
         "countTokens",
         "bidiGenerateContent"
       ],
-      "rank": 61
+      "rank": 63
     },
     "gemini-2.5-flash-native-audio-preview-09-2025": {
       "id": "gemini-2.5-flash-native-audio-preview-09-2025",
@@ -3257,7 +3353,7 @@
         "countTokens",
         "bidiGenerateContent"
       ],
-      "rank": 62
+      "rank": 64
     },
     "gemini-2.5-flash-native-audio-latest": {
       "id": "gemini-2.5-flash-native-audio-latest",
@@ -3308,7 +3404,7 @@
         "countTokens",
         "bidiGenerateContent"
       ],
-      "rank": 63
+      "rank": 65
     },
     "gemini-2.5-flash": {
       "id": "gemini-2.5-flash",
@@ -3361,7 +3457,7 @@
         "createCachedContent",
         "batchGenerateContent"
       ],
-      "rank": 64
+      "rank": 66
     },
     "gemini-2.5-flash-lite": {
       "id": "gemini-2.5-flash-lite",
@@ -3414,7 +3510,7 @@
         "createCachedContent",
         "batchGenerateContent"
       ],
-      "rank": 65
+      "rank": 67
     },
     "gemini-2.5-pro-preview-tts": {
       "id": "gemini-2.5-pro-preview-tts",
@@ -3463,7 +3559,7 @@
         "generateContent",
         "batchGenerateContent"
       ],
-      "rank": 66
+      "rank": 68
     },
     "gemini-2.5-flash-preview-tts": {
       "id": "gemini-2.5-flash-preview-tts",
@@ -3511,7 +3607,7 @@
         "countTokens",
         "generateContent"
       ],
-      "rank": 67
+      "rank": 69
     },
     "gemini-2.5-flash-image": {
       "id": "gemini-2.5-flash-image",
@@ -3561,7 +3657,7 @@
         "countTokens",
         "batchGenerateContent"
       ],
-      "rank": 68
+      "rank": 70
     }
   }
 }
