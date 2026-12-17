@@ -2,11 +2,11 @@
   "schema_version": "2.0.0",
   "provider": "google_ai_studio",
   "name": "Google AI Studio (Gemini)",
-  "updated_at": "2026-12-16T16:10:18.120554",
-  "total_models": 71,
+  "updated_at": "2026-12-17T16:10:24.578803",
+  "total_models": 73,
   "tasks_summary": {
     "text-generation": 26,
-    "realtime-multimodal": 12,
+    "realtime-multimodal": 14,
     "text-to-speech": 5,
     "text-to-image": 9,
     "text-to-music": 4,
@@ -2403,6 +2403,100 @@
       ],
       "rank": 45
     },
+    "gemini-live-duplex-1": {
+      "id": "gemini-live-duplex-1",
+      "full_id": "models/gemini-live-duplex-1",
+      "display_name": "Gemini Live Duplex 1",
+      "family": "gemini",
+      "category": "live",
+      "tier": "standard",
+      "is_recommended": false,
+      "is_open_source": false,
+      "description": {
+        "en": "Gemini Live Duplex 1"
+      },
+      "tasks": [
+        "realtime-multimodal"
+      ],
+      "modalities": {
+        "input": [
+          "audio",
+          "text",
+          "video"
+        ],
+        "output": [
+          "audio",
+          "text"
+        ],
+        "supports_documents": false
+      },
+      "limits": {
+        "context_window": 1048576,
+        "max_output_tokens": 65536,
+        "default_temperature": 1.0
+      },
+      "pricing": {
+        "input_per_1m": null,
+        "output_per_1m": null
+      },
+      "features": {
+        "thinking": true,
+        "function_calling": false,
+        "structured_outputs": false,
+        "system_instruction": false,
+        "caching": false,
+        "streaming": false
+      },
+      "supported_actions": [],
+      "rank": 46
+    },
+    "gemini-live-1": {
+      "id": "gemini-live-1",
+      "full_id": "models/gemini-live-1",
+      "display_name": "Gemini Live 1",
+      "family": "gemini",
+      "category": "live",
+      "tier": "standard",
+      "is_recommended": false,
+      "is_open_source": false,
+      "description": {
+        "en": "Gemini Live 1"
+      },
+      "tasks": [
+        "realtime-multimodal"
+      ],
+      "modalities": {
+        "input": [
+          "audio",
+          "text",
+          "video"
+        ],
+        "output": [
+          "audio",
+          "text"
+        ],
+        "supports_documents": false
+      },
+      "limits": {
+        "context_window": 131072,
+        "max_output_tokens": 65536,
+        "default_temperature": 1.0
+      },
+      "pricing": {
+        "input_per_1m": null,
+        "output_per_1m": null
+      },
+      "features": {
+        "thinking": true,
+        "function_calling": false,
+        "structured_outputs": false,
+        "system_instruction": false,
+        "caching": false,
+        "streaming": false
+      },
+      "supported_actions": [],
+      "rank": 47
+    },
     "gemini-flash-lite-latest": {
       "id": "gemini-flash-lite-latest",
       "full_id": "models/gemini-flash-lite-latest",
@@ -2454,7 +2548,7 @@
         "createCachedContent",
         "batchGenerateContent"
       ],
-      "rank": 46
+      "rank": 48
     },
     "antigravity-preview-09-2026": {
       "id": "antigravity-preview-09-2026",
@@ -2503,7 +2597,7 @@
         "generateContent",
         "countTokens"
       ],
-      "rank": 47
+      "rank": 49
     },
     "antigravity-preview-05-2026": {
       "id": "antigravity-preview-05-2026",
@@ -2552,7 +2646,7 @@
         "generateContent",
         "countTokens"
       ],
-      "rank": 48
+      "rank": 50
     },
     "deep-research-preview-04-2026": {
       "id": "deep-research-preview-04-2026",
@@ -2601,7 +2695,7 @@
         "generateContent",
         "countTokens"
       ],
-      "rank": 49
+      "rank": 51
     },
     "nano-banana-pro-preview": {
       "id": "nano-banana-pro-preview",
@@ -2651,7 +2745,7 @@
         "countTokens",
         "batchGenerateContent"
       ],
-      "rank": 50
+      "rank": 52
     },
     "gemini-transcribe-live-1": {
       "id": "gemini-transcribe-live-1",
@@ -2700,7 +2794,7 @@
       "supported_actions": [
         "bidiGenerateContent"
       ],
-      "rank": 51
+      "rank": 53
     },
     "gemini-transcribe-1": {
       "id": "gemini-transcribe-1",
@@ -2747,7 +2841,7 @@
         "generateContent",
         "countTokens"
       ],
-      "rank": 52
+      "rank": 54
     },
     "gemini-omni-flash-preview": {
       "id": "gemini-omni-flash-preview",
@@ -2799,7 +2893,7 @@
         "generateContent",
         "countTokens"
       ],
-      "rank": 53
+      "rank": 55
     },
     "gemini-embedding-001": {
       "id": "gemini-embedding-001",
@@ -2849,7 +2943,7 @@
         "countTokens",
         "asyncBatchEmbedContent"
       ],
-      "rank": 54
+      "rank": 56
     },
     "gemini-decision-1": {
       "id": "gemini-decision-1",
@@ -2898,7 +2992,7 @@
       "supported_actions": [
         "createDecision"
       ],
-      "rank": 55
+      "rank": 57
     },
     "gemma-4-26b-a4b-it": {
       "id": "gemma-4-26b-a4b-it",
@@ -2946,7 +3040,7 @@
         "generateContent",
         "countTokens"
       ],
-      "rank": 56
+      "rank": 58
     },
     "antigravity-preview-latest": {
       "id": "antigravity-preview-latest",
@@ -2994,7 +3088,7 @@
         "generateContent",
         "countTokens"
       ],
-      "rank": 57
+      "rank": 59
     },
     "gemini-3.1-pro-preview-customtools": {
       "id": "gemini-3.1-pro-preview-customtools",
@@ -3047,7 +3141,7 @@
         "createCachedContent",
         "batchGenerateContent"
       ],
-      "rank": 58
+      "rank": 60
     },
     "gemini-2.5-computer-use-preview-10-2025": {
       "id": "gemini-2.5-computer-use-preview-10-2025",
@@ -3096,7 +3190,7 @@
         "generateContent",
         "countTokens"
       ],
-      "rank": 59
+      "rank": 61
     },
     "gemini-robotics-er-2-preview": {
       "id": "gemini-robotics-er-2-preview",
@@ -3147,7 +3241,7 @@
         "createCachedContent",
         "batchGenerateContent"
       ],
-      "rank": 60
+      "rank": 62
     },
     "aqa": {
       "id": "aqa",
@@ -3194,7 +3288,7 @@
       "supported_actions": [
         "generateAnswer"
       ],
-      "rank": 61
+      "rank": 63
     },
     "gemini-3-flash-preview": {
       "id": "gemini-3-flash-preview",
@@ -3247,7 +3341,7 @@
         "createCachedContent",
         "batchGenerateContent"
       ],
-      "rank": 62
+      "rank": 64
     },
     "gemini-2.5-pro": {
       "id": "gemini-2.5-pro",
@@ -3300,7 +3394,7 @@
         "createCachedContent",
         "batchGenerateContent"
       ],
-      "rank": 63
+      "rank": 65
     },
     "gemini-2.5-flash-native-audio-preview-12-2025": {
       "id": "gemini-2.5-flash-native-audio-preview-12-2025",
@@ -3351,7 +3445,7 @@
         "countTokens",
         "bidiGenerateContent"
       ],
-      "rank": 64
+      "rank": 66
     },
     "gemini-2.5-flash-native-audio-preview-09-2025": {
       "id": "gemini-2.5-flash-native-audio-preview-09-2025",
@@ -3402,7 +3496,7 @@
         "countTokens",
         "bidiGenerateContent"
       ],
-      "rank": 65
+      "rank": 67
     },
     "gemini-2.5-flash-native-audio-latest": {
       "id": "gemini-2.5-flash-native-audio-latest",
@@ -3453,7 +3547,7 @@
         "countTokens",
         "bidiGenerateContent"
       ],
-      "rank": 66
+      "rank": 68
     },
     "gemini-2.5-flash": {
       "id": "gemini-2.5-flash",
@@ -3506,7 +3600,7 @@
         "createCachedContent",
         "batchGenerateContent"
       ],
-      "rank": 67
+      "rank": 69
     },
     "gemini-2.5-flash-lite": {
       "id": "gemini-2.5-flash-lite",
@@ -3559,7 +3653,7 @@
         "createCachedContent",
         "batchGenerateContent"
       ],
-      "rank": 68
+      "rank": 70
     },
     "gemini-2.5-pro-preview-tts": {
       "id": "gemini-2.5-pro-preview-tts",
@@ -3608,7 +3702,7 @@
         "generateContent",
         "batchGenerateContent"
       ],
-      "rank": 69
+      "rank": 71
     },
     "gemini-2.5-flash-preview-tts": {
       "id": "gemini-2.5-flash-preview-tts",
@@ -3656,7 +3750,7 @@
         "countTokens",
         "generateContent"
       ],
-      "rank": 70
+      "rank": 72
     },
     "gemini-2.5-flash-image": {
       "id": "gemini-2.5-flash-image",
@@ -3706,7 +3800,7 @@
         "countTokens",
         "batchGenerateContent"
       ],
-      "rank": 71
+      "rank": 73
     }
   }
 }
