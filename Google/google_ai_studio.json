@@ -2,7 +2,7 @@
   "schema_version": "2.0.0",
   "provider": "google_ai_studio",
   "name": "Google AI Studio (Gemini)",
-  "updated_at": "2026-12-28T16:11:14.565642",
+  "updated_at": "2026-12-29T16:11:20.577235",
   "total_models": 75,
   "tasks_summary": {
     "text-generation": 28,
@@ -980,8 +980,8 @@
         "default_temperature": 1.0
       },
       "pricing": {
-        "input_per_1m": 0.06,
-        "output_per_1m": 0.1
+        "input_per_1m": 0.083,
+        "output_per_1m": 0.139
       },
       "features": {
         "thinking": true,
